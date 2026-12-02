@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ArrangementEventColours version="1" caseSensitive="0" showSummary="1">
+	<Rule order="1" matchType="Exact" colour="#FFE058" pattern="Guitar solo"/>
+	<Rule order="2" matchType="Exact" colour="#FF5706" pattern="Vocals"/>
+	<Rule order="3" matchType="Exact" colour="#FF5706" pattern="Verse 1"/>
+	<Rule order="4" matchType="Exact" colour="#FF5706" pattern="Verse 2"/>
+	<Rule order="5" matchType="Exact" colour="#FF5706" pattern="Chorus"/>
+	<Rule order="6" matchType="Exact" colour="#FF5706" pattern="Bridge"/>
+	<Rule order="7" matchType="Exact" colour="#B3C275" pattern="Drums"/>
+	<Rule order="8" matchType="Exact" colour="#8E9864" pattern="Ending"/>
+	<Rule order="9" matchType="Exact" colour="#8E9864" pattern="Intro"/>
+	<Rule order="10" matchType="Exact" colour="#8E9864" pattern="Outro"/>
+</ArrangementEventColours>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClassFactory>
+
+	<!-- The colouring command. Bind it to a key in Keyboard Shortcuts. -->
+	<ScriptClass
+		classID="{4193349E-CB2D-49FC-B51D-C082B83602B7}"
+		category="EditTask"
+		subCategory="TrackEdit"
+		name="Colour Arranger Track"
+		sourceFile="colourmain.js"
+		functionName="createColourEventsTask">
+		<Attribute id="menuGroup" value="Scripts"/>
+		<Attribute id="commandCategory" value="Colour Arranger Track"/>
+		<Attribute id="alwaysEnabled" value="1"/>
+	</ScriptClass>
+
+	<!-- The rule editor with import and export. -->
+	<ScriptClass
+		classID="{C9B53ECD-6D04-4BA9-9018-CD4D624D95E6}"
+		category="EditTask"
+		subCategory="TrackEdit"
+		name="Colour Arranger Track Settings"
+		sourceFile="colourmain.js"
+		functionName="createSettingsTask">
+		<Attribute id="menuGroup" value="Scripts"/>
+		<Attribute id="commandCategory" value="Colour Arranger Track"/>
+		<Attribute id="alwaysEnabled" value="1"/>
+	</ScriptClass>
+
+</ClassFactory>

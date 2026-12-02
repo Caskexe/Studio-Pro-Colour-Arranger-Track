@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaInformation>
+	<Attribute id="Package:ID" value="CASKaudio.ColourArrangerTrack"/>
+	<Attribute id="Package:Name" value="Colour Arranger Track"/>
+	<Attribute id="Package:Version" value="1.0.0"/>
+	<Attribute id="Package:Vendor" value="CASKaudio"/>
+	<Attribute id="Package:SkinFile" value="skin/"/>
+</MetaInformation>
