@@ -1,18 +1,23 @@
-# Colour Arranger Track
+# Fender Studio Pro: Colour Arranger Track
 
 A script package for Fender Studio Pro that colours Arranger Track sections by name. Set your rules once, run one command, and Verse, Chorus, Bridge and the rest all pick up their colours.
 
-It is open source. The full source is in the `source` folder.
+The full source is in the `Source code` folder.
 
 Only the Arranger Track is ever read. Events on audio, instrument, marker, chord and video tracks are never touched, even when their names match a rule. Names, positions and lengths are never changed either. Only colours are.
+
+<img width="642" height="628" alt="Colour arranger track screenshot" src="https://github.com/user-attachments/assets/35c18c3d-9f39-4d67-8974-9879cf8cd706" />
 
 ## Installation
 
 1. Close Studio Pro.
-2. Copy `ColourArrangerTrack.package` into `C:\Program Files\Fender\Studio Pro 8\Scripts\`. Windows will ask for administrator rights.
+2. Copy `ColourArrangerTrack.package` into `C:\Program Files\Fender\Studio Pro 8\Scripts\`. Windows may ask for administrator rights.
 3. Start Studio Pro.
 
 To rebuild the package from source, double-click `Build Package.bat`. It writes a fresh `ColourArrangerTrack.package` next to the batch file.
+
+DON'T FORGET: When you update Studio Pro, it removes all your scripts from the Scripts folder!
+
 
 ## Setting up your rules
 
