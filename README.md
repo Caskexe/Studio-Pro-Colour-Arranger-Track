@@ -6,6 +6,8 @@ I originally made this as a replacement for the event-colouring feature in **Col
 
 The full source code is included in the `Source code` folder.
 
+I have only tested with Studio Pro 8 on Windows 10, but scripts should work across all platforms.
+
 <img width="642" height="628" alt="Colour arranger track screenshot" src="https://github.com/user-attachments/assets/35c18c3d-9f39-4d67-8974-9879cf8cd706" />
 
 ## Installation
